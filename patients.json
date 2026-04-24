@@ -1,0 +1,84 @@
+{
+  "patients": [
+{
+    "id": 1,
+    "name": "Ali Khan",
+    "age": 32,
+    "gender": "Male",
+    "disease": "Flu",
+    "admission_date": "2026-04-10"
+  },
+  {
+    "id": 2,
+    "name": "Sara Ahmed",
+    "age": 28,
+    "gender": "Female",
+    "disease": "Diabetes",
+    "admission_date": "2026-03-22"
+  },
+  {
+    "id": 3,
+    "name": "Usman Tariq",
+    "age": 45,
+    "gender": "Male",
+    "disease": "Hypertension",
+    "admission_date": "2026-04-01"
+  },
+  {
+    "id": 4,
+    "name": "Ayesha Malik",
+    "age": 35,
+    "gender": "Female",
+    "disease": "Asthma",
+    "admission_date": "2026-02-15"
+  },
+  {
+    "id": 5,
+    "name": "Bilal Hussain",
+    "age": 50,
+    "gender": "Male",
+    "disease": "Heart Disease",
+    "admission_date": "2026-01-30"
+  },
+  {
+    "id": 6,
+    "name": "Fatima Noor",
+    "age": 22,
+    "gender": "Female",
+    "disease": "Migraine",
+    "admission_date": "2026-04-12"
+  },
+  {
+    "id": 7,
+    "name": "Hassan Raza",
+    "age": 40,
+    "gender": "Male",
+    "disease": "COVID-19",
+    "admission_date": "2026-03-05"
+  },
+  {
+    "id": 8,
+    "name": "Zainab Ali",
+    "age": 30,
+    "gender": "Female",
+    "disease": "Allergy",
+    "admission_date": "2026-04-18"
+  },
+  {
+    "id": 9,
+    "name": "Omar Farooq",
+    "age": 27,
+    "gender": "Male",
+    "disease": "Dengue",
+    "admission_date": "2026-04-02"
+  },
+  {
+    "id": 10,
+    "name": "Hina Sheikh",
+    "age": 38,
+    "gender": "Female",
+    "disease": "Arthritis",
+    "admission_date": "2026-03-28"
+  }
+]
+}
